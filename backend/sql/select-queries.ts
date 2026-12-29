@@ -1,0 +1,1 @@
+export const selectAllSnippets: string = `SELECT ROWID as id, title, description, language, createdAt FROM Snippets`;
